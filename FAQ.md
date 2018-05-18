@@ -92,7 +92,7 @@ Equivocation is probably the most interesting of the possible faults. Essentiall
 
 ## How does the safety proof work with these faulty validators?
 
-Now that we are equipped with knowledge about what faulty validators actually look like, we can talk about we handle them in the safety proof.
+Now that we are equipped with knowledge about what faulty validators actually look like, we can talk about how we handle them in the safety proof.
 
 Recall in the last step of the safety proof, when we said that two validators who both detected estimate safety had the same estimate, as we knew they shared a common future protocol state that must have this estimate as well (by the definition of estimate safety).
 
