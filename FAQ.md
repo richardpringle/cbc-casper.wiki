@@ -80,7 +80,7 @@ To show that estimate safety leads to consensus safety is fairly straight forwar
 
 ## Wait, what about faulty validators?
 
-In the above safety proof, we left out any mention of faulty nodes or validators. However, nodes crashing or acting in unexpected ways may may make make it impossible for other nodes to make a decision at the end of the protocols execution, or lead to different nodes making conflicting decisions. As we are interested in creating a fault tolerant algorithm, we have to make sure that our safety proof can handle these faults.
+In the above safety proof, we left out any mention of faulty nodes or validators. However, nodes crashing or acting in unexpected ways may make it impossible for other nodes to make a decision at the end of the protocols execution, or lead to different nodes making conflicting decisions. As we are interested in creating a fault tolerant algorithm, we have to make sure that our safety proof can handle these faults.
 
 First, let us define the three main types of faults we have to worry about in CBC:  crash faults, invalid messages, and equivocation.
 
